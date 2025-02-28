@@ -3,10 +3,11 @@
 **Área:**  
 PROYECTO PEDAGÓGICO INTEGRADO
 
-**Autores:**  
-- Fredy Alejandro Zapata Osorio  
+**Autores:** 
+- Hector Fabio Garcia Isaza 
+- John Faber Estrada Rave
 - Juan Pablo Cardona Calderon  
-- Hector Fabio Garcia Isaza
+
 
 **Institución:**  
 Politécnico Colombiano Jaime Isaza Cadavid  
