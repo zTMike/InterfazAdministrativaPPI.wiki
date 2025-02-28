@@ -1,113 +1,291 @@
-# Desarrollo de un sitio web en Django para la gestión de pedidos de la Finca La Marquesa
+Desarrollar un sitio web utilizando el framework Django que permita la gestión de los pedidos de la finca la marquesa
+Área:
+PROYECTO PEDAGÓGICO INTEGRADO
 
-**Área**: PROYECTO PEDAGÓGICO INTEGRADO  
-**Autores**:  
-- Fredy Alejandro Zapata Osorio  
-- Juan Pablo Cardona Calderon  
-- Hector Fabio Garcia Isaza  
-**Institución**: Politécnico Colombiano Jaime Isaza Cadavid  
-**Año**: 2024  
+Autores:
 
----
+Fredy Alejandro Zapata Osorio
+Juan Pablo Cardona Calderon
+Hector Fabio Garcia Isaza
+Institución:
+Politécnico Colombiano Jaime Isaza Cadavid
+Facultad de Ingeniería
+Técnico Profesional en Programación de Sistemas de Información
+Medellín – Colombia
+2024
 
-## Contenido
-1. [Descripción de la necesidad](#1-descripción-de-la-necesidad)  
-2. [Objetivo general](#2-objetivo-general)  
-3. [Objetivos específicos](#3-objetivos-específicos)  
-4. [Alcance](#4-alcance)  
-5. [Pregunta de investigación](#5-pregunta-de-investigación)  
-6. [Marco teórico](#6-marco-teórico)  
-7. [Requerimientos](#7-requerimientos)  
-8. [Proyectos similares](#8-proyectos-similares)  
-9. [Árbol de problemas](#9-árbol-de-problemas)  
-10. [Cronograma](#10-cronograma)  
-11. [Prototipo](#11-prototipo)  
-12. [Validación primer cuadrante (4 entrevistas)](#12-validación-primer-cuadrante)  
-13. [Conclusiones Validación primer cuadrante](#13-conclusiones-validación-primer-cuadrante)  
-14. [Validación segundo cuadrante (4 entrevistas)](#14-validación-segundo-cuadrante)  
-15. [Bibliografía](#15-bibliografía)  
+Contenido
+[Descripción de la necesidad](https://github.com/zTMike/InterfazAdministrativaPPI/wiki/Home/_edit#descripci%C3%B3n-de-la-necesidad)
+[Objetivo general](https://github.com/zTMike/InterfazAdministrativaPPI/wiki/Home/_edit#objetivo-general)
+[Objetivos específicos](https://github.com/zTMike/InterfazAdministrativaPPI/wiki/Home/_edit#objetivos-espec%C3%ADficos)
+[Alcance](https://github.com/zTMike/InterfazAdministrativaPPI/wiki/Home/_edit#alcance)
+[Pregunta de investigación](https://github.com/zTMike/InterfazAdministrativaPPI/wiki/Home/_edit#pregunta-de-investigaci%C3%B3n)
+[Marco teórico](https://github.com/zTMike/InterfazAdministrativaPPI/wiki/Home/_edit#marco-te%C3%B3rico)
+[Requerimientos](https://github.com/zTMike/InterfazAdministrativaPPI/wiki/Home/_edit#requerimientos)
+[Proyectos similares](https://github.com/zTMike/InterfazAdministrativaPPI/wiki/Home/_edit#proyectos-similares)
+[Árbol de problemas](https://github.com/zTMike/InterfazAdministrativaPPI/wiki/Home/_edit#%C3%A1rbol-de-problemas)
+[Cronograma](https://github.com/zTMike/InterfazAdministrativaPPI/wiki/Home/_edit#cronograma)
+[Prototipo](https://github.com/zTMike/InterfazAdministrativaPPI/wiki/Home/_edit#prototipo)
+[Validación primer cuadrante](https://github.com/zTMike/InterfazAdministrativaPPI/wiki/Home/_edit#validaci%C3%B3n-primer-cuadrante)
+[Conclusiones Validación primer cuadrante](https://github.com/zTMike/InterfazAdministrativaPPI/wiki/Home/_edit#conclusiones-validaci%C3%B3n-primer-cuadrante)
+[Validación segundo cuadrante](https://github.com/zTMike/InterfazAdministrativaPPI/wiki/Home/_edit#validaci%C3%B3n-segundo-cuadrante)
+[Conclusiones Validación primer cuadrante (2)](https://github.com/zTMike/InterfazAdministrativaPPI/wiki/Home/_edit#conclusiones-validaci%C3%B3n-primer-cuadrante-2)
+[Bibliografía](https://github.com/zTMike/InterfazAdministrativaPPI/wiki/Home/_edit#bibliograf%C3%ADa)
+Descripción de la necesidad
+La Finca La Marquesa de Santo Domingo, situada en el municipio de Santo Domingo, Antioquia, es reconocida por su producción agrícola, que incluye huevos, frutas y verduras frescas, así como semillas y fertilizantes.
 
----
+La página facilitará el proceso de pedidos, brindando a nuestros clientes una experiencia de compra fácil y conveniente.
 
-## 1. Descripción de la necesidad  
-La Finca La Marquesa de Santo Domingo necesita un sistema web para gestionar pedidos de sus productos agrícolas (huevos, frutas, verduras, semillas y fertilizantes).
+Objetivo general
+Desarrollar un sitio web utilizando el framework Django que permita la gestión de los pedidos de la finca La Marquesa.
 
----
+Objetivos específicos
+Realizar un análisis exhaustivo de las necesidades y desafíos específicos que enfrenta La Finca La Marquesa en su proceso de producción agrícola, identificando áreas de mejora en la gestión de pedidos, logística y atención al cliente, para evaluar las preferencias y expectativas de los clientes actuales y potenciales.
+Diseñar una plataforma de pedidos en línea que sea intuitiva y fácil de usar para los clientes, con una interfaz amigable que permita a los usuarios navegar sin dificultades y realizar pedidos de manera eficiente.
+Desarrollar la aplicación web según los requisitos establecidos en las etapas de análisis y diseño, garantizando que la aplicación sea escalable y pueda manejar un crecimiento futuro en la base de clientes.
+Implementar la plataforma de pedidos en línea de manera gradual, asegurando una transición sin problemas para los clientes existentes, realizando pruebas exhaustivas con usuarios reales para validar la funcionalidad y la seguridad de la aplicación, y permitiendo recopilar comentarios y retroalimentación de los usuarios para realizar mejoras continuas y mantener la estabilidad del sistema.
+Alcance
+Los usuarios de la aplicación solo podrán ver y agregar productos al carrito, mientras que los administradores podrán:
 
-## 2. Objetivo general  
-Desarrollar un sitio web con Django para gestionar pedidos de la finca.
+Crear productos.
+Agregar existencias al inventario.
+Cambiar de estado los pedidos.
+Crear nuevos usuarios.
+Nota: Esta aplicación no contará con una pasarela de pago.
 
----
+Administrador
+Registro e inicio de sesión: El usuario podrá iniciar sesión para autenticarse como administrador.
+Productos: Podrá crear productos.
+Inventario: Se visualizarán todos los productos disponibles y sus cantidades.
+Pedidos: Se mostrarán todos los pedidos generados por todos los usuarios.
+Los administradores se encargan de entregar los pedidos en la finca y cambiar el estado de Pendiente a Recibido.
+Usuario
+Registro e inicio de sesión: Los usuarios podrán registrarse para realizar sus pedidos.
+Productos: Los usuarios podrán seleccionar los productos que desean agregar al pedido.
+Pedidos: Se visualizarán los pedidos realizados de cada usuario.
+Pregunta de investigación
+¿Cuál es la mejor forma para facilitar el proceso de pedidos de la finca La Marquesa?
 
-## 3. Objetivos específicos  
-1. Analizar necesidades de la finca.  
-2. Diseñar plataforma intuitiva.  
-3. Desarrollar aplicación escalable.  
-4. Implementar con pruebas de usuarios.  
+Marco teórico
+La agricultura desempeña un papel fundamental en la economía global al proporcionar alimentos y materias primas para diversas industrias. La creación de una plataforma de comercio electrónico para vender productos agrícolas aprovecha la tendencia de las compras en línea y ofrece la oportunidad de mejorar la accesibilidad y la eficiencia en la distribución de productos frescos.
 
----
+La producción agrícola abarca una amplia variedad de cultivos, productos animales y productos relacionados, que se cultivan y cosechan en diferentes regiones. En este proyecto se centra en la finca La Marquesa, reconocida por su producción de huevos, frutas, verduras frescas, semillas y fertilizantes.
 
-## 4. Alcance  
-### Administrador  
-- Gestión de productos e inventario.  
-- Cambio de estado de pedidos.  
+La demanda de productos agrícolas está influenciada por factores como la población, los hábitos alimenticios y las preferencias de los consumidores. El mercado es diverso, abarcando desde consumidores individuales hasta empresas y restaurantes.
 
-### Usuario  
-- Registro y realización de pedidos.  
+Según un artículo de Agronet:
 
----
+“El uso de plataformas de comercio electrónico disminuye los costos de transacción y los tiempos de almacenamiento; además, incrementa el crecimiento de estas organizaciones, cierra brechas geográficas y reduce la necesidad de intermediarios.”
 
-## 5. Pregunta de investigación  
-¿Cómo facilitar el proceso de pedidos de la Finca La Marquesa?
+Esto indica que el comercio en plataformas electrónicas ha tenido un crecimiento importante en los últimos años, ofreciendo a los consumidores una forma fácil de realizar compras desde cualquier lugar y en cualquier momento.
 
----
+De igual forma, un artículo de la Universidad Cooperativa de Colombia menciona:
 
-## 6. Marco teórico  
-El comercio electrónico optimiza costos y tiempos en agricultura (Agronet, 2022). Plataformas web mejoran acceso a mercados rurales.
+“El mercado campesino incrementa los ingresos de los productores, demostrando la importancia de la economía campesina para el abastecimiento de la ciudad. Propone a los gobiernos una estrategia de desarrollo basada en vínculos comerciales más justos entre el sector rural y urbano, ayudando a disminuir la pobreza en el campo y ofreciendo garantías para que los campesinos puedan vivir, cultivar y vender con seguridad sus productos, además de ser una oportunidad para aliviar el alto índice de desnutrición.”
 
----
+Para el desarrollo de la plataforma se deben considerar aspectos como:
 
-## 7. Requerimientos  
-### Funcionales  
-| Código | Descripción |  
-|--------|-------------|  
-| RQF01  | Crear/editar perfiles de usuario |  
-| RQF04  | Seleccionar productos |  
+Una interfaz de usuario intuitiva que facilite la navegación y la realización de pedidos.
+La integración de un sistema de gestión de inventario.
+La seguridad de los datos de los clientes.
+Por último, la plataforma debe cumplir con las regulaciones y estándares locales y nacionales relacionados con la venta en línea de productos agrícolas, incluyendo regulaciones de seguridad alimentaria, leyes de protección al consumidor y políticas de privacidad, garantizando una solución web eficiente para la venta de productos agrícolas.
 
-### No funcionales  
-| Código | Descripción |  
-|--------|-------------|  
-| RQNF01 | Interfaz intuitiva |  
-| RQNF04 | Almacenamiento seguro |  
+Requerimientos
+Funcionales
+RQF01
+Tipo: Funcional
+Área: Gestión de Usuarios
+Descripción: La aplicación debe permitir a los clientes crear y editar sus perfiles de usuario.
+Autor: Cliente
+RQF02
+Tipo: Funcional
+Área: Gestión de Usuarios
+Descripción: Los usuarios deben poder ingresar información personal, como nombre, dirección y preferencias de entrega.
+Autor: Cliente
+RQF03
+Tipo: Funcional
+Área: Gestión de Usuarios
+Descripción: Los clientes podrán actualizar su información cuando sea necesario.
+Autor: Cliente
+RQF04
+Tipo: Funcional
+Área: Proceso de Pedidos
+Descripción: Los clientes deben poder seleccionar los productos que desean comprar (huevos, frutas, verduras, semillas, fertilizantes, etc.).
+Autor: Cliente
+RQF08
+Tipo: Funcional
+Área: Proceso de Pedidos
+Descripción: Debe haber una opción para especificar la cantidad deseada de cada producto.
+Autor: Cliente
+RQF06
+Tipo: Funcional
+Área: Administración de Inventarios
+Descripción: La aplicación debe mantener un registro actualizado de los niveles de inventario para cada tipo de producto.
+Autor: Cliente
+No funcionales
+RQNF01
+Tipo: No Funcional
+Área: Facilidad de Uso
+Descripción: La página web debe ser intuitiva y fácil de navegar para los clientes.
+Autor: Cliente
+RQNF02
+Tipo: No Funcional
+Área: Facilidad de Uso
+Descripción: La interfaz debe ser clara y amigable, con instrucciones sencillas para realizar pedidos.
+Autor: Cliente
+RQNF03
+Tipo: No Funcional
+Área: Plataforma Web
+Descripción: La aplicación debe desarrollarse como una página web accesible desde cualquier navegador.
+Autor: Cliente
+RQNF04
+Tipo: No Funcional
+Área: Almacenamiento de Datos
+Descripción: Los datos de los clientes, pedidos y productos deben almacenarse de manera segura en una base de datos.
+Autor: Cliente
+RQNF05
+Tipo: No Funcional
+Área: Almacenamiento de Datos
+Descripción: Se debe garantizar la confidencialidad y la integridad de la información.
+Autor: Cliente
+Proyectos similares
+(Sección reservada para información sobre proyectos similares.)
 
----
+Árbol de problemas
+(Sección reservada para el árbol de problemas.)
 
-## 12. Validación primer cuadrante (4 entrevistas)  
-### Entrevistados:  
-1. **Catalina Zapata** (21 años):  
-   - *Importancia*: "Innovación para campesinos".  
-   - *Utilidad*: "Agiliza pedidos".  
+Cronograma
+(Sección reservada para el cronograma.)
 
-2. **Angela Suarez** (25 años):  
-   - *Importancia*: "Rapidez en entregas".  
+Prototipo
+Página principal
+Inicio de sesión
+Registro
+Quiénes somos
+Validación primer cuadrante
+Validación de usuario #1
+Nombre y apellido: Catalina Zapata
+Edad: 21
+Vive en: Medellín
+Pregunta y Respuesta:
 
-3. **César Gómez** (20 años):  
-   - *Importancia*: "Solución ingeniosa".  
+¿Por qué es importante el proyecto?
+R: Porque es una propuesta innovadora para ayudar a los campesinos a entrar y explorar nuevas tecnologías.
+¿Por qué es útil la idea del proyecto?
+R: Porque ayudaría a agilizar todo el sistema de pedidos.
+Firma: Catalina Zapata
 
-4. **Juan Caicedo** (24 años):  
-   - *Utilidad*: "Evita descuidos".  
+Validación de usuario #2
+Nombre y apellido: Angela Maria Suarez
+Edad: 25 años
+Vive en: Medellín
+Pregunta y Respuesta:
 
----
+¿Por qué es importante el proyecto?
+R: Porque aumentaría la rapidez con la que se entregan y generan los pedidos.
+¿Por qué es útil la idea del proyecto?
+R: Porque así ahorraríamos tiempo a la hora de realizar pedidos.
+Firma: Angela Suarez
 
-## 14. Validación segundo cuadrante (4 entrevistas)  
-### Entrevistados:  
-1. **Catalina Zapata**: Sugiere mostrar catálogo de productos.  
-2. **Angela Suarez**: Propone sección de testimonios.  
-3. **César Gómez**: Recomienda mapa interactivo.  
-4. **Juan Caicedo**: Solicita integración con redes sociales.  
+Validación de usuario #3
+Nombre y apellido: Cesar Rafael Gómez Cruz
+Edad: 20 años
+Vive en: Medellín
+Pregunta y Respuesta:
 
----
+¿Por qué es importante el proyecto?
+R: Es importante ya que normalmente estos procesos se hacen manualmente y un sitio web que haga todo esto suena muy ingenioso.
+¿Por qué es útil la idea del proyecto?
+R: Porque es una propuesta innovadora para ayudar a las personas del campo.
+Firma: César Gómez
 
-## 15. Bibliografía  
-1. Agronet (2022). *Comercio electrónico en agricultura*. [Enlace](https://www.agronet.gov.co)  
-2. Compra Agro (2024). *Tienda para agricultores*. [Enlace](https://comproagro.com)  
+Validación de usuario #4
+Nombre y apellido: Juan Caicedo Rojas
+Edad: 24 años
+Vive en: Medellín
+Pregunta y Respuesta:
+
+¿Por qué es importante el proyecto?
+R: Porque facilitará las diversas tareas que se realizan en torno a los pedidos de la finca.
+¿Por qué es útil la idea del proyecto?
+R: Claro que sí, sería útil porque así no existirían los descuidos que muchas veces perjudican a los clientes de la finca.
+Firma: Juan Caicedo
+
+Conclusiones Validación primer cuadrante
+Según las respuestas a las preguntas:
+
+¿Por qué es importante el proyecto?
+¿Por qué es útil la idea del proyecto?
+Se concluye que los encuestados coinciden en que el proyecto es crucial, ya que aborda una necesidad real en el mercado rural.
+
+Validación segundo cuadrante
+Validación de usuario #1
+Nombre y apellido: Catalina Zapata
+Edad: 21
+Vive en: Medellín
+Pregunta y Respuesta:
+
+¿Qué opina usted sobre el prototipo diseñado?
+R: Estoy impresionada con el prototipo. Es evidente que se ha prestado atención a los detalles.
+¿Qué mejoraría del prototipo?
+R: Si tuviera que sugerir alguna mejora, tal vez me gustaría que se mostraran los productos y cómo se vería el catálogo.
+Firma: Catalina Zapata
+
+Validación de usuario #2
+Nombre y apellido: Angela Maria Suarez
+Edad: 25 años
+Vive en: Medellín
+Pregunta y Respuesta:
+
+¿Qué opina usted sobre el prototipo diseñado?
+R: Me gusta especialmente la sección de "Quiénes Somos", ya que resalta la labor de la finca y sus cualidades.
+¿Qué mejoraría del prototipo?
+R: Creo que el prototipo es excelente en su mayoría, pero consideraría agregar una sección de testimonios o reseñas de clientes para aumentar la credibilidad del sitio web.
+Firma: Angela Suarez
+
+Validación de usuario #3
+Nombre y apellido: Cesar Rafael Gómez Cruz
+Edad: 20 años
+Vive en: Medellín
+Pregunta y Respuesta:
+
+¿Qué opina usted sobre el prototipo diseñado?
+R: Me encanta el diseño del prototipo. Es limpio y fácil de navegar.
+¿Qué mejoraría del prototipo?
+R: El prototipo es genial en general, pero se podría agregar un mapa interactivo que muestre la ubicación exacta de la finca y brinde información sobre cómo llegar para quienes deseen visitarla.
+Firma: César Gómez
+
+Validación de usuario #4
+Nombre y apellido: Juan Caicedo Rojas
+Edad: 24 años
+Vive en: Medellín
+Pregunta y Respuesta:
+
+¿Qué opina usted sobre el prototipo diseñado?
+R: El prototipo me parece excelente. La combinación de colores y la disposición de los elementos lo hacen muy atractivo visualmente.
+¿Qué mejoraría del prototipo?
+R: Aunque el prototipo es muy bueno, creo que podría beneficiarse de una mayor integración con redes sociales, permitiendo compartir fácilmente los productos en plataformas como Instagram y Facebook.
+Firma: Juan Caicedo
+
+Conclusiones Validación primer cuadrante (2)
+Según las respuestas sobre:
+
+¿Qué opina usted sobre el prototipo diseñado?
+¿Qué mejoraría del prototipo?
+Se concluye que es importante considerar las recomendaciones de los encuestados. Estas señalan la ausencia de funcionalidades que se consideran relevantes para el proyecto, siempre que no excedan los límites del alcance previamente establecido.
+
+Bibliografía
+AGRONET. (24 de 08 de 2022). Comercio electrónico optimiza mercado de frutas y verduras en Bogotá.
+Obtenido de [Agronet.gov.com](https://www.agronet.gov.co/Noticias/Paginas/Comercio-electr%C3%B3nico-optimiza-mercado-de-frutas-y-verduras-en-Bogot%C3%A1.aspx)
+
+Martin Bojaca, J., & Delgado Benavides, G. I. (2021). Tienda virtual para los agricultores de Mercaorinoquia.
+Obtenido de [Universidad Cooperativa de Colombia](https://repository.ucc.edu.co/server/api/core/bitstreams/21e13ae9-b28a-419c-99e5-8c3f96df8e49/content)
+
+La Casa del Granjero. (2024). Tienda de productos para mascotas.
+[lacasadelgranjero.com](https://www.lacasadelgranjero.com/)
+
+Finca el Ocaso. (2024). Tienda de café.
+[fincaelocasosalento.com/w](https://www.fincaelocasosalento.com/w)
+
+Compra Agro. (2024). Tienda para agricultores colombianos.
+[comproagro.com](https://comproagro.com/)
